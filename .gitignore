@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (large)
+dataset/
+
+# Trained models
+*.pth
+
+# Generated outputs
+prediction_output.png
+training_loss.png
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.env/
